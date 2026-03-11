@@ -1,0 +1,37 @@
+body{
+    background-color: #741f8a;
+}
+.header{
+    height: 10%;
+}
+.dashboard{
+    margin-right: 75%;
+    text-align: center;
+    background-color: #8e24aa;
+    margin-left: -15px;
+}
+li{
+    list-style: none;
+}
+.botoes{
+    text-align: start;
+    padding-left: 13px;
+}
+.botoes li{
+    list-style: circle;
+}
+.foto{
+    width: 50%;
+    border-radius: 65px;
+}
+.skills{
+    background-color: wheat;
+    margin-left: 28%;
+    margin-top: -45%;
+}
+.skills li{
+    border: 3px solid rgba(0, 0, 0, 0.349);
+    margin: 1rem;
+    border-radius: 1rem;
+    padding: .5rem;
+}
